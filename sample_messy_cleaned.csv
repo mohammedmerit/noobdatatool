@@ -1,0 +1,7 @@
+user_id,user_name,email_address,age,home_city,signup_date
+1,Alice,alice@email.com,28.0,Chennai,2024-01-15
+2,Bob,Unknown,34.0,Mumbai,2024-02-20
+3,Unknown,carol@email.com,32.5,Delhi,2024-03-10
+4,David,david@email.com,45.0,Bangalore,2024-01-30
+5,Eve,eve@email.com,31.0,Chennai,2024-04-05
+6,Frank,frank@email.com,29.0,Unknown,2024-05-01
